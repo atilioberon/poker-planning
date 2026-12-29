@@ -22,3 +22,22 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Variables de entorno (NO commitear)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Docker
+mongodb_data/
+
+# Backups de MongoDB
+*.archive
+backup*.gz
+
+# Certificados SSL (si se usan en desarrollo)
+*.pem
+*.key
+*.crt
